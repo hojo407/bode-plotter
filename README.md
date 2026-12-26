@@ -32,7 +32,7 @@ The cause of this difference is still under investigation.
 
 ## Problems solved
 - **Serial stalls:** sending 1000 raw samples per frequency stopped partway, so the sine fit moved onto the board.
-- **Impossible phase:** phase went past -90° and gain rose at high frequency. Updating the DAC between slow measurements caused it; a hardware timer fixed it.
+- **Impossible phase:** phase went past -90° and gain rose at high frequency. Updating the DAC between slow measurements caused it and a hardware timer fixed it.
 
 ## Next steps
 Diode and transistor curve tracing, and second-order active filters.
