@@ -44,7 +44,5 @@ The cause of this difference is still under investigation.
 
 Diode and transistor curve tracing, and second-order active filters.
 
-<<<<<<< HEAD
 *AI used for assistance in calculations*
 
->>>>>>> 026de7c (Rename project)
