@@ -1,4 +1,4 @@
-# Pocket Lab: a Bode plotter on an Arduino UNO R4 WiFi
+# Bode plotter on an Arduino UNO R4 WiFi
 
 Measures the gain and phase of an analog circuit from 10 Hz to 2 kHz and compares them with theory.
 
