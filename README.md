@@ -37,4 +37,4 @@ The cause of this difference is still under investigation.
 ## Next steps
 Diode and transistor curve tracing, and second-order active filters.
 
-*AI used for assistance*
+*AI used for assistance in calculations*
